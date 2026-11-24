@@ -99,7 +99,7 @@ div.middle{
     border-radius: 5px;
     background-color: grey;
     bottom: 30%;
-    left: 100%;
+    left: 95%;
 }
 
 .middle .p_2::after{
@@ -111,7 +111,7 @@ div.middle{
     border-radius: 5px;
     background-color: grey;
     bottom: 45%;
-    right: 20%;
+    right: 23%;
 }
 
 .products{
